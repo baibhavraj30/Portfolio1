@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baibhav Raj | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #0f172a;
+            --accent-glow: #2dd4bf;
+            --text-bright: #f1f5f9;
+            --card-glass: rgba(30, 41, 59, 0.7);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* Applied the new font style here */
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-bright);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section with New Background Image */
+        header {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), 
+                        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 700;
+            letter-spacing: -2px;
+            color: var(--accent-glow);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        section { margin-bottom: 80px; }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--accent-glow);
+            text-transform: uppercase;
+            border-bottom: 2px solid rgba(45, 212, 191, 0.2);
+            display: inline-block;
+        }
+
+        /* Experience & Internship Style */
+        .experience-card {
+            background: var(--card-glass);
+            padding: 30px;
+            border-left: 4px solid var(--accent-glow);
+            border-radius: 0 15px 15px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .experience-card h3 { color: #fff; margin-bottom: 5px; }
+        .company-name { color: var(--accent-glow); font-weight: 600; margin-bottom: 10px; }
+        .duration { font-size: 0.9rem; color: #94a3b8; margin-bottom: 15px; }
+
+        /* Skills Layout */
+        .skills-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: rgba(45, 212, 191, 0.1);
+            border: 1px solid var(--accent-glow);
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: var(--accent-glow);
+            color: var(--bg-deep);
+        }
+
+        /* Project Cards */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .p-card {
+            background: var(--card-glass);
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .p-card:hover {
+            transform: translateY(-8px);
+            background: rgba(45, 212, 191, 0.05);
+        }
+
+        /* Contact Details */
+        .contact-info {
+            background: var(--card-glass);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .contact-link {
+            display: block;
+            color: var(--accent-glow);
+            text-decoration: none;
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Baibhav Raj</h1>
+        <p>Software Developer | CS Diploma Student</p>
+    </header>
+
+    <div class="container">
+        
+        <section>
+            <h2>Profile</h2>
+            <p>I am a Computer Science student at <strong>Government Polytechnic Muzaffarpur</strong>. My core focus is building scalable software solutions. I am driven by logic and a deep-seated aim to excel in the field of Software Development.</p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <div class="experience-card">
+                <h3>Web Development Intern</h3>
+                <div class="company-name">Satyarth Technology Pvt Ltd</div>
+                <div class="duration">1 Month Internship</div>
+                <p>Focused on frontend technologies, assisting in building responsive web components and improving user interfaces for company projects.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-flex">
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">Python</div>
+                <div class="skill-tag">C Programming</div>
+                <div class="skill-tag">Web Development</div>
+                <div class="skill-tag">CSS3</div>
+                <div class="skill-tag">Software Logic</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="p-card">
+                    <h3>Smart Calculator</h3>
+                    <p>Web application capable of solving complex arithmetic with a custom-built CSS interface.</p>
+                </div>
+                <div class="p-card">
+                    <h3>Academic Records System</h3>
+                    <p>A C-programming project designed to manage and organize student data efficiently.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="contact-info">
+                <h2>Connect With Me</h2>
+                <p>Email: <a href="mailto:singhbaibhav312@gmail.com" class="contact-link">singhbaibhav312@gmail.com</a></p>
+                <p>Phone: <span class="contact-link">+91 8578041608</span></p>
+                <p style="margin-top: 15px;">Muzaffarpur, Bihar, India</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Baibhav Raj. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
